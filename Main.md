@@ -1,6 +1,7 @@
 # Getting started
 To get started, you'll need to import the library to your project (.NET7 Winforms) and some pictureboxes[^1] on a form. The pictureboxes can be any size, but for  Radial dials, they should be 1:1 squares for *Quarter* and *ThreeQuarter* dials, 1:2 (or 2:1) for *Semi* dials. This is only recommended for the optimal appearance but shouldn't have any bearing on how they operate.
 
+In the demo images, the pictureboxes have their `BorderStyle` property set to "FixedSingle". This is for the very thin grey borders around the dials
 
 # Radial Dials
 ## Variants
@@ -73,10 +74,9 @@ So here, the value from the nud is passed through to the dial, and the picturebo
 # Tiltmeters
 Tiltmeters currently only have a single variant and are well due some, but for now:
 
-
+TBF
 
 # Barcharts
-
-
+TBF
 
 [^1]: The pictureboxes are optional, but recommended. You can use other controls (I think? I've only tested with panels) but only pictureboxes natively support double buffering which stops it flickering when re-painting. Alternatively, you can make a custom rectangle object and use that instead of a picturebox's `.DisplayRectangle`, and use the form's paint method and *PaintEvents* object, but that's extra hassle. Forms do have a `DoubleBuffered` property.
