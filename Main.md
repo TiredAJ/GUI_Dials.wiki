@@ -1,5 +1,5 @@
 # Getting started
-To get started, you'll need to import the library to your project (.NET7 Winforms) and some pictureboxes[^1] on a form. The pictureboxes can be any size, but for  Radial dials, they should be 1:1 squares for *Quarter* and *ThreeQuarter* dials and *Semi* dials should be 1:2. This is only recommended for the optimal appearance but shouldn't have any bearing on how they operate.
+To get started, you'll need to import the library to your project (.NET7 Winforms) and some pictureboxes[^1] on a form. The pictureboxes can be any size, but for  Radial dials, they should be 1:1 squares for *Quarter* and *ThreeQuarter* dials, 1:2 (or 2:1) for *Semi* dials. This is only recommended for the optimal appearance but shouldn't have any bearing on how they operate.
 
 
 # Radial Dials
