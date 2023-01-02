@@ -5,10 +5,12 @@ To get started, you'll need to import the library to your project (.NET7 Winform
 # Radial Dials
 ## Variants
 There are currently 3 radial dial (RD) shapes: *Quarter*, *Semi* and *ThreeQuarter*.
+
 ![Pasted image 20230102011440](https://user-images.githubusercontent.com/95362658/210191360-bbc8e3b3-b6c8-404c-ac0c-29f0e542513f.png)
 
 They can be configured through the *DialShape* enum (e.g. `DialShape.Quarter`).
 Further, there are two kinds, filled and non-filled:
+
 ![Pasted image 20230102011944](https://user-images.githubusercontent.com/95362658/210191367-5e61213c-d975-4c53-a6c8-2948043a054a.png)
 
 
@@ -37,9 +39,9 @@ RD1 = new RadialDial
 ```
  - Firstly, you need to pass in the rectangle it'll work in. We'll use the picturebox's `DisplayRectangle` property. 
  - `DialShape.Quarter` just defines the type of dial, with a choice of *Quarter*, *Semi* and *ThreeQuarter*.
- - The DialOrientation property defines what quarter the dial starts from when drawing. For anything larger than a *Quarter* dial, it draws the remaining quarters in the next clockwise area. So a semi dial set to `DialOrientation.NorthWest` will look like
-  ![Pasted image 20230102013741](https://user-images.githubusercontent.com/95362658/210191381-d6ff4266-6646-4bdb-bffa-7ef21ff0d323.png)
-  The dial is in the first "quarter", pointing north-westerly.
+ - The DialOrientation property defines what quarter the dial starts from when drawing. For anything larger than a *Quarter* dial, it draws the remaining quarters in the next clockwise area. So a semi dial set to `DialOrientation.NorthWest` will look like:
+
+  ![Pasted image 20230102013741](https://user-images.githubusercontent.com/95362658/210191381-d6ff4266-6646-4bdb-bffa-7ef21ff0d323.png) The dial is in the first "quarter", pointing north-westerly.
 -  The colours correspond to the dial's Background, Border and Line (needle) colours respectively. It's recommended to use the built-in `Color` struct to select from pre-defined colours, but custom colours should work.
 - the final two arguments are the needle's thickness and the max value of the dial.
 
